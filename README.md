@@ -1,4 +1,4 @@
-# SAP Joule AI
+# SAP Joule AI 
 ## Introduction to SAP Joule Studio
 ### SAP Business AI Platform
 SAP Business AI is not a normal LLM AI like others, it understand the full context of the business and helps to create the Automated workflows, AI Agents that enhance the Business and solves the real life problems. 
