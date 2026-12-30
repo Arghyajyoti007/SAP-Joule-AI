@@ -14,4 +14,4 @@ The SAP Business AI is based on three pillers:
 ---
 ## Joule Studio
 Joule Studio is a AI First Development Environment for creating Agents, Apps, Workflows. 
-
+ 
