@@ -13,5 +13,13 @@ The SAP Business AI is based on three pillers:
 
 ---
 ## Joule Studio
-Joule Studio is a AI First Development Environment for creating Agents, Apps, Workflows. 
+**Joule Studio is SAP's unified, AI-first development environment for creating agents, applications, and workflows.**
+Joule Studio combines AI-assisted development with SAP business context, flexible development tools, and enterprise governance. This helps organizations move from initial business ideas to agentic solutions that can be deployed, managed, and improved over time.
+
+***How Joule Studio Fits into the Joule Experience:***  
+Joule has 4 components:
+- Joule Work: The user-facing workspace where businees user can interact with AI-powered capabilities through Natural Language.
+- Joule Assistance: It helps to use business and role specific context to coordinate Joule Agents and support complex business processes.
+- Joule 
  
+
