@@ -20,6 +20,9 @@ Joule Studio combines AI-assisted development with SAP business context, flexibl
 Joule has 4 components:
 - Joule Work: The user-facing workspace where businees user can interact with AI-powered capabilities through Natural Language.
 - Joule Assistance: It helps to use business and role specific context to coordinate Joule Agents and support complex business processes.
-- Joule 
+- Joule Agents: To perform specialized tasks within business workflows.
+- Joule Studio: Provide the Development environment for creating custom agents and extending SAP-delivered agents.
+
+
  
 
